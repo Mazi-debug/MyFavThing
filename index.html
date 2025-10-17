@@ -18,6 +18,12 @@
         <p>Click the button to find out more about me!</p>
         <button id="showinfobtn">Show me!</button>
       </section>
+
+      <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+       <span class="close" onclick="closeLightbox(event)"></span>&times;</span>
+       <img id="lightbox-img" src="" alt="Lightbox Image" />
+       <div class="lightbox-caption" id="lightbox-caption"></div>
+      </div>
     </main>
   </body>
   <script src="js-assets/script.js"></script>

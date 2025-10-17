@@ -35,3 +35,23 @@ document.getElementById("showinfobtn").addEventListener("click", function()
     infobox.style.display = "block";
     console.log("Information displayed on this page.");
 });
+
+function openLightbox(imgSrc, caption) {
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxCaption = document.getElementById("lightbox-caption");
+
+    lightboxImg.src = imgSrc;
+    lightboxCaption.textContent = caption;
+    lightbox.classList.add("active");
+    document.body.style.overflow = "hidden";
+}
+
+function closeLightbox(event) {
+    const lightbox = document.getElementById("lightbox");
+    const content = document.getElementById("lightbox-content");
+    if (event.target === lightbox || event.target === content.querySelector(".close")) {
+        lightbox.classList.remove("active");
+        document.body.style.overflow = "auto";
+    }
+}
